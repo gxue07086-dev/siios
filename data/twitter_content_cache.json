@@ -1,99 +1,99 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T00:55:21.157411",
-    "total_items": 59
+    "last_updated": "2026-12-31T07:45:08.002363",
+    "total_items": 61
   },
   "content": {
     "tech": [
       {
-        "title": "NIST – Cryptographic Algorithm Transitions",
+        "title": "Cryptographic Algorithm Transitions",
         "url": "https://csrc.nist.gov/projects/crypto-transitions",
         "source": "Hacker News",
-        "score": 223
+        "score": 525
       },
       {
         "title": "Ladybird is now available for Windows",
         "url": "https://ladybird.org/posts/windows-alpha/",
         "source": "Hacker News",
-        "score": 880
+        "score": 1087
       },
       {
         "title": "How LLMs work, an intuitive and visual guide",
         "url": "https://www.jonathanlhuang.com/llms/",
         "source": "Hacker News",
-        "score": 702
+        "score": 950
       },
       {
-        "title": "Cryptography's Main-Character-Syndrome Problem",
-        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/",
         "source": "Hacker News",
-        "score": 117
-      },
-      {
-        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-        "source": "Hacker News",
-        "score": 86
-      },
-      {
-        "title": "How to install Anubis on SteamOS",
-        "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-        "source": "Hacker News",
-        "score": 38
-      },
-      {
-        "title": "Down the USB-C rabbit hole",
-        "url": "https://chuck.is/usb-c/",
-        "source": "Hacker News",
-        "score": 295
-      },
-      {
-        "title": "RSS is the best social media network/platform/protocol, here's why",
-        "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-        "source": "Hacker News",
-        "score": 300
+        "score": 163
       },
       {
         "title": "Shrooms.md – recreational drugs for your agent",
         "url": "https://github.com/xraymemory/shrooms.md",
         "source": "Hacker News",
-        "score": 381
+        "score": 517
       },
       {
-        "title": "Vegetables are now half as nutritious than 60 years ago",
-        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+        "title": "Down the USB-C rabbit hole",
+        "url": "https://chuck.is/usb-c/",
         "source": "Hacker News",
-        "score": 82
+        "score": 400
       },
       {
-        "title": "Terminal Graphics Kit",
-        "url": "https://www.tgk.dev/",
+        "title": "Why I love Julia",
+        "url": "https://blog.ofdisorder.de/blogs/006.html",
         "source": "Hacker News",
-        "score": 100
+        "score": 138
       },
       {
-        "title": "Running Windows NT on a PlayStation 2",
-        "url": "https://rgsilva.com/blog/ps2-nt/",
+        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
         "source": "Hacker News",
-        "score": 23
-      },
-      {
-        "title": "The Most Important Question of the Post-AI Era",
-        "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-        "source": "Hacker News",
-        "score": 16
-      },
-      {
-        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-        "url": "https://arxiv.org/abs/2612.40127",
-        "source": "Hacker News",
-        "score": 89
+        "score": 157
       },
       {
         "title": "Card skimmer hiding inside an icon as an invisible 1px image",
         "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
         "source": "Hacker News",
-        "score": 22
+        "score": 101
+      },
+      {
+        "title": "Vegetables are now half as nutritious than 60 years ago?",
+        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+        "source": "Hacker News",
+        "score": 341
+      },
+      {
+        "title": "Running Windows NT on a PlayStation 2",
+        "url": "https://rgsilva.com/blog/ps2-nt/",
+        "source": "Hacker News",
+        "score": 81
+      },
+      {
+        "title": "RSS is the modern web at a more sensible pace",
+        "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+        "source": "Hacker News",
+        "score": 390
+      },
+      {
+        "title": "We live in a poorly written sci-fi movie",
+        "url": "https://galshaya.com/sci-fi",
+        "source": "Hacker News",
+        "score": 118
+      },
+      {
+        "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+        "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+        "source": "Hacker News",
+        "score": 94
+      },
+      {
+        "title": "ARMing Java: digging into an obscure hardware JVM",
+        "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+        "source": "Hacker News",
+        "score": 185
       }
     ],
     "ai": [
@@ -101,71 +101,93 @@
         "title": "Ladybird is now available for Windows",
         "url": "https://ladybird.org/posts/windows-alpha/",
         "source": "Hacker News AI",
-        "score": 880
+        "score": 1087
       },
       {
         "title": "How LLMs work, an intuitive and visual guide",
         "url": "https://www.jonathanlhuang.com/llms/",
         "source": "Hacker News AI",
-        "score": 702
-      },
-      {
-        "title": "Cryptography's Main-Character-Syndrome Problem",
-        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-        "source": "Hacker News AI",
-        "score": 117
-      },
-      {
-        "title": "The Most Important Question of the Post-AI Era",
-        "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-        "source": "Hacker News AI",
-        "score": 16
-      },
-      {
-        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-        "url": "https://arxiv.org/abs/2612.40127",
-        "source": "Hacker News AI",
-        "score": 89
+        "score": 950
       },
       {
         "title": "Oooops they did it again [video]",
         "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
         "source": "Hacker News AI",
-        "score": 53
+        "score": 85
       },
       {
-        "title": "SpaceX used Anthropic AI to train Grok",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "title": "Request Your Claude Data",
+        "url": "https://declauding.org/",
         "source": "Hacker News AI",
-        "score": 442
+        "score": 241
       },
       {
         "title": "A rare portrait of the newsroom on the night the Titanic sank",
         "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
         "source": "Hacker News AI",
-        "score": 165
+        "score": 182
+      },
+      {
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "source": "Hacker News AI",
+        "score": 462
+      },
+      {
+        "title": "SpaceX used Anthropic AI to train Grok",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "source": "Hacker News AI",
+        "score": 506
+      },
+      {
+        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+        "url": "https://arxiv.org/abs/2612.40127",
+        "source": "Hacker News AI",
+        "score": 123
       },
       {
         "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
         "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
         "source": "Hacker News AI",
-        "score": 54
+        "score": 60
+      },
+      {
+        "title": "Cryptography's Main-Character-Syndrome Problem",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "source": "Hacker News AI",
+        "score": 161
+      },
+      {
+        "title": "Human directed agent swarm claims to have found a lot of fraud by City of Austin",
+        "url": "https://twitter.com/atxdatadigger/status/2131392602280694217",
+        "source": "Hacker News AI",
+        "score": 18
       }
     ],
     "news": [
       {
-        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "New year ceasefire between Russia and Ukraine appears to be holding",
         "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+        "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
       },
       {
         "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
       },
       {
@@ -176,16 +198,6 @@
       {
         "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
         "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
       }
     ],
