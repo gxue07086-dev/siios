@@ -1,219 +1,222 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T12:17:18.364141",
-    "total_items": 63
+    "last_updated": "2027-01-01T20:42:14.026413",
+    "total_items": 61
   },
   "content": {
     "tech": [
       {
-        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-        "url": "https://github.com/openai/codex/issues/71902",
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
         "source": "Hacker News",
-        "score": 481
+        "score": 373
       },
       {
-        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-        "url": "https://thelastshelf.org/",
+        "title": "OoOpsie: A new project from Matt Godbolt",
+        "url": "https://ooopsie.dev/#program=sum-array",
         "source": "Hacker News",
-        "score": 646
+        "score": 210
       },
       {
-        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
         "source": "Hacker News",
-        "score": 234
+        "score": 729
       },
       {
-        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "title": "What if the bottleneck is software demand, not supply?",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
         "source": "Hacker News",
-        "score": 96
+        "score": 261
       },
       {
-        "title": "River-1-Base: 2.66T-parameter open-weight model",
-        "url": "https://river.ai/river-1-base",
+        "title": "Tell HN: Travis CI shutting down by July 2027",
+        "url": "https://news.ycombinator.com/item?id=51150413",
         "source": "Hacker News",
-        "score": 896
+        "score": 147
       },
       {
-        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-        "url": "https://news.ycombinator.com/item?id=51139671",
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
         "source": "Hacker News",
-        "score": 687
+        "score": 171
       },
       {
-        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-        "url": "https://github.com/ianchitdas/Cadence",
+        "title": "Fil-C's Legacy Capability Models",
+        "url": "https://fil-c.org/legacy_capability_models",
         "source": "Hacker News",
-        "score": 12
+        "score": 15
       },
       {
-        "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-        "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+        "title": "Chongqing on Cyberpunk 35mm",
+        "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
         "source": "Hacker News",
-        "score": 92
+        "score": 154
       },
       {
-        "title": "Squid reveal a different evolutionary route to complex nervous systems",
-        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+        "title": "The Bell: A Muon Detecting Christmas Ornament",
+        "url": "https://github.com/idlehandsdev/the-bell",
         "source": "Hacker News",
-        "score": 124
+        "score": 85
       },
       {
-        "title": "Bliss lies on the other side of boredom",
-        "url": "https://www.henrikkarlsson.xyz/p/boredom",
+        "title": "Public Domain Day 2027 in Literature",
+        "url": "https://standardebooks.org/blog/public-domain-day-2027",
         "source": "Hacker News",
-        "score": 160
+        "score": 142
       },
       {
-        "title": "Optimus Gen 3 plays soccer [video]",
-        "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "url": "https://news.ycombinator.com/item?id=51146328",
         "source": "Hacker News",
-        "score": 170
+        "score": 231
       },
       {
-        "title": "Espix: A small Unix-like operating system for the ESP32",
-        "url": "https://github.com/RoanBrand/espix",
+        "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+        "url": "https://news.ycombinator.com/item?id=51150910",
         "source": "Hacker News",
-        "score": 92
+        "score": 48
       },
       {
-        "title": "\"Read Kierkegaard. And Flush.\"",
-        "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+        "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+        "url": "https://www.workatastartup.com/jobs/130666",
         "source": "Hacker News",
-        "score": 45
+        "score": 1
       },
       {
-        "title": "Open Problems in History",
-        "url": "https://historyproblems.com/about",
+        "title": "Functor, Applicative, Monad",
+        "url": "https://vitez.me/functor-applicative-monad",
         "source": "Hacker News",
-        "score": 181
+        "score": 83
       },
       {
-        "title": "Keeping SSH keys off my laptop",
-        "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+        "title": "Crusader Kings III and AI Use",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
         "source": "Hacker News",
-        "score": 143
+        "score": 78
       }
     ],
     "ai": [
       {
-        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-        "url": "https://github.com/openai/codex/issues/71902",
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
         "source": "Hacker News AI",
-        "score": 482
+        "score": 729
+      },
+      {
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+        "source": "Hacker News AI",
+        "score": 171
+      },
+      {
+        "title": "Public Domain Day 2027 in Literature",
+        "url": "https://standardebooks.org/blog/public-domain-day-2027",
+        "source": "Hacker News AI",
+        "score": 142
+      },
+      {
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "source": "Hacker News AI",
+        "score": 231
+      },
+      {
+        "title": "Crusader Kings III and AI Use",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+        "source": "Hacker News AI",
+        "score": 78
+      },
+      {
+        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+        "source": "Hacker News AI",
+        "score": 380
+      },
+      {
+        "title": "The frustrations of Show HN in the AI age",
+        "url": "https://timjansen.id/p/feed/post/21",
+        "source": "Hacker News AI",
+        "score": 197
+      },
+      {
+        "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+        "url": "https://opengamemaster.com/",
+        "source": "Hacker News AI",
+        "score": 48
+      },
+      {
+        "title": "A list of disposable email domains",
+        "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+        "source": "Hacker News AI",
+        "score": 50
       },
       {
         "title": "Another jaguar spotted in Arizona, raising hope for species in US",
         "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
         "source": "Hacker News AI",
-        "score": 92
+        "score": 174
       },
       {
-        "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-        "url": "https://omalled.com/projects/apps/uncraq/",
+        "title": "Tell HN: You can't ever change your Anthropic email",
+        "url": "https://news.ycombinator.com/item?id=51145835",
         "source": "Hacker News AI",
-        "score": 24
-      },
-      {
-        "title": "Humans will walk on the Moon again before HS2 is finished",
-        "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-        "source": "Hacker News AI",
-        "score": 117
-      },
-      {
-        "title": "Ask HN: Good alternatives to Claude?",
-        "url": "https://news.ycombinator.com/item?id=51139409",
-        "source": "Hacker News AI",
-        "score": 399
-      },
-      {
-        "title": "Nice Plaintext Formats",
-        "url": "https://aartaka.me/plaintext-formats.html",
-        "source": "Hacker News AI",
-        "score": 144
-      },
-      {
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "source": "Hacker News AI",
-        "score": 915
-      },
-      {
-        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-        "source": "Hacker News AI",
-        "score": 203
-      },
-      {
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "source": "Hacker News AI",
-        "score": 1420
-      },
-      {
-        "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-        "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-        "source": "Hacker News AI",
-        "score": 60
-      },
-      {
-        "title": "Apodex Flash – AI Foundation Model for Scientific Discovery",
-        "url": "https://www.apodex.com/flash",
-        "source": "Hacker News AI",
-        "score": 5
-      },
-      {
-        "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-        "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-        "source": "Hacker News AI",
-        "score": 44
-      },
-      {
-        "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
-        "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
-        "source": "Hacker News AI",
-        "score": 25
+        "score": 397
       }
     ],
     "news": [
       {
-        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
       },
       {
         "title": "In pictures: World rings in new year with spectacular celebrations",
         "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World"
-      },
-      {
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver ",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World"
       }
     ],
     "art": [
+      {
+        "title": " With up to $400 off at Creality, 2027 is the year to finally take up 3D printing ",
+        "url": "https://www.creativebloq.com/deals/with-up-to-usd400-off-at-creality-2027-is-the-year-to-finally-take-up-3d-printing",
+        "source": "Creative Bloq"
+      },
+      {
+        "title": " 3 ways GTA 6’s shadow will shape game design in 2027, according to indie devs ",
+        "url": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
+        "source": "Creative Bloq"
+      },
+      {
+        "title": " Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools ",
+        "url": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools",
+        "source": "Creative Bloq"
+      },
       {
         "title": " 'I want to be open to change, not allow it to paralyze me': New Year's resolutions with Lauren Wong Lee ",
         "url": "https://www.creativebloq.com/features/i-want-to-be-open-to-change-not-allow-it-to-paralyze-me-new-years-resolutions-with-lauren-wong-lee",
@@ -232,21 +235,6 @@
       {
         "title": " 6 artists who inspired us to pick up a pencil in 2026 ",
         "url": "https://www.creativebloq.com/features/5-artists-who-inspired-us-to-pick-up-a-pencil-in-2026",
-        "source": "Creative Bloq"
-      },
-      {
-        "title": " 2026 was the year AI plagiarism became a real problem in art and design ",
-        "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
-        "source": "Creative Bloq"
-      },
-      {
-        "title": " How to paint beautiful foliage with gouache ",
-        "url": "https://www.creativebloq.com/how-to/how-to-paint-beautiful-foliage-with-gouache",
-        "source": "Creative Bloq"
-      },
-      {
-        "title": " The iPhone turns 20 in 2027 – here's why I won't be celebrating ",
-        "url": "https://www.creativebloq.com/features/the-iphone-turns-20-this-year-heres-why-i-wont-be-celebrating",
         "source": "Creative Bloq"
       }
     ],
@@ -289,38 +277,38 @@
     ],
     "gaming": [
       {
+        "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
+        "url": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
+        "source": "Polygon"
+      },
+      {
+        "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+        "url": "https://www.polygon.com/public-domain-list-2027/",
+        "source": "Polygon"
+      },
+      {
+        "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
+        "url": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+        "source": "Polygon"
+      },
+      {
+        "title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+        "url": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+        "source": "Polygon"
+      },
+      {
+        "title": "How to Join the Vindictus: Defying Fate Open Beta Test ",
+        "url": "https://www.polygon.com/vindictus-defying-fate-open-beta-details/",
+        "source": "Polygon"
+      },
+      {
+        "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
+        "url": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
+        "source": "Polygon"
+      },
+      {
         "title": "The 50 Most Anticipated Games of 2027",
         "url": "https://www.polygon.com/most-anticipated-games-2027/",
-        "source": "Polygon"
-      },
-      {
-        "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
-        "url": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
-        "source": "Polygon"
-      },
-      {
-        "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
-        "url": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
-        "source": "Polygon"
-      },
-      {
-        "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-        "url": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-        "source": "Polygon"
-      },
-      {
-        "title": "The Video Games We Played the Most in 2026",
-        "url": "https://www.polygon.com/most-played-video-games-2026-hours/",
-        "source": "Polygon"
-      },
-      {
-        "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
-        "url": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
-        "source": "Polygon"
-      },
-      {
-        "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
-        "url": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
         "source": "Polygon"
       }
     ],
